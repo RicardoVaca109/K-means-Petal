@@ -1,0 +1,13 @@
+Se aplicó el algoritmo K-Means al conjunto de datos petal_variety.csv utilizando las variables petal.length y petal.width, ya que son las que mejor separan las especies de Iris.
+
+Mediante el método del codo, se determinó que el número óptimo de clusters es k = 3, lo que coincide con las tres variedades conocidas: Setosa, Versicolor y Virginica.
+
+El modelo formó tres grupos bien diferenciados:
+
+Cluster 0: pétalos pequeños → Setosa
+
+Cluster 1: pétalos medianos → Versicolor
+
+Cluster 2: pétalos grandes → Virginica
+
+Los resultados muestran que las dimensiones del pétalo permiten una separación clara entre especies.
